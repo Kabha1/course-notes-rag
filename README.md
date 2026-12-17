@@ -84,3 +84,10 @@ ruff check . && pytest -q
 | `CHUNK_SIZE` / `CHUNK_OVERLAP` | `800` / `150` | Chunk length and overlap, in characters |
 | `TOP_K` | `4` | How many chunks are sent to the LLM |
 | `RAG_DB_PATH` | `./chroma_db` | Where the index is stored |
+
+## Author
+
+Mohammed Kabha
+
+- GitHub: <https://github.com/Kabha1>
+- LinkedIn: <https://www.linkedin.com/in/muhammad-kabha-7b0a19421>
